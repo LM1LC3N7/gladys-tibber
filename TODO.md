@@ -57,3 +57,4 @@
 - Production (solar) consumption nodes and `accumulatedReward`.
 - The `testMeasurement` subscription behind a "demo" switch for users
   without a Pulse.
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = inline SVG wordmark of the header of https://tibber.com/en (unmodified, currentColor renders black). https://tibber.com/en/legal-notice: trademark rights reserved, no rule on logos; press material of dedicated press sites is public. Owner read there: Tibber AS.

@@ -3,8 +3,7 @@
 **Connecteur non officiel, sans lien avec Tibber.** Il amène votre compte
 Tibber dans Gladys : les prix horaires de l'électricité de votre maison
 (aujourd'hui et demain), le niveau de prix Tibber, votre consommation et,
-avec un Tibber Pulse ou Watty, la puissance en direct. Tibber est une marque
-de Tibber AS. Disponible là où Tibber vend de l'électricité : Norvège, Suède,
+avec un Tibber Pulse ou Watty, la puissance en direct. Disponible là où Tibber vend de l'électricité : Norvège, Suède,
 Allemagne et Pays-Bas.
 
 Jamais testé avec un vrai compte Tibber ni un vrai Pulse pour l'instant.
@@ -128,3 +127,5 @@ serveurs de Tibber (`api.tibber.com`, `websocket-api.tibber.com`). Votre adresse
 qu'à nommer l'appareil quand la maison n'a pas de surnom. Le volume `/data` de
 l'intégration ne contient qu'une clé aléatoire, une empreinte (HMAC) d'un jeton
 refusé (jamais le jeton) et la fin d'une pause 429.
+
+Tibber et son logo sont des marques de Tibber AS. Cette intégration est non officielle, sans lien avec Tibber AS ni approuvée par Tibber AS.
