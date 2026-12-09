@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.7] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of Tibber (with its trademark notice)
@@ -109,7 +111,8 @@ the notes of the version's GitHub Release.
   price history, plus the monthly subscription.
 - "Test the connection" button.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-tibber/compare/v0.1.6...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-tibber/compare/v0.1.7...HEAD
+[0.1.7]: https://github.com/LM1LC3N7/gladys-tibber/compare/v0.1.6...v0.1.7
 [0.1.6]: https://github.com/LM1LC3N7/gladys-tibber/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LM1LC3N7/gladys-tibber/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-tibber/compare/v0.1.3...v0.1.4
