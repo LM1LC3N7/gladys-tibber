@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.8] - 2026-12-30
+
 ### Fixed
 
 - Memory growth: the date formatters are now created once and reused. A new one at every call kept native memory that
@@ -116,7 +118,8 @@ the notes of the version's GitHub Release.
   price history, plus the monthly subscription.
 - "Test the connection" button.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-tibber/compare/v0.1.7...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-tibber/compare/v0.1.8...HEAD
+[0.1.8]: https://github.com/LM1LC3N7/gladys-tibber/compare/v0.1.7...v0.1.8
 [0.1.7]: https://github.com/LM1LC3N7/gladys-tibber/compare/v0.1.6...v0.1.7
 [0.1.6]: https://github.com/LM1LC3N7/gladys-tibber/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LM1LC3N7/gladys-tibber/compare/v0.1.4...v0.1.5
