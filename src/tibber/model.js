@@ -9,6 +9,7 @@
 // -----------------------------------------------------------------------------
 
 import { LEVELS } from '../constants.js';
+import { dateFormatter } from '../dateFormatter.js';
 
 const num = (value) => (typeof value === 'number' && Number.isFinite(value) ? value : null);
 
@@ -50,7 +51,7 @@ export function slotsOf(prices = []) {
 
 /** The local calendar date (YYYY-MM-DD) of an instant in a time zone. */
 export function localDate(t, timeZone) {
-  return new Intl.DateTimeFormat('en-CA', {
+  return dateFormatter('en-CA', {
     timeZone,
     year: 'numeric',
     month: '2-digit',
@@ -60,7 +61,7 @@ export function localDate(t, timeZone) {
 
 /** The local wall clock { hour, minute } of an instant. */
 export function localClock(t, timeZone) {
-  const parts = new Intl.DateTimeFormat('en-GB', {
+  const parts = dateFormatter('en-GB', {
     timeZone,
     hour: '2-digit',
     minute: '2-digit',
